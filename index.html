@@ -4,95 +4,129 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="Xemo brings useful everyday tools together in one simple platform.">
-  <title>Xemo — Everyday Tools. One Platform.</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/app.js" defer></script>
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Xemo brings useful everyday digital tools together in one simple platform.">
+  <title>Xemo — Everyday Tools, One Platform</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="header">
-    <a class="logo" href="index.html">xemo<span>.</span></a>
+  <header class="navbar">
+    <a href="#" class="logo">xemo<span>.</span></a>
 
-    <nav class="nav">
+    <nav>
       <a href="#tools">Tools</a>
-      <a href="#categories">Categories</a>
-      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
     </nav>
 
-    <a class="header-button" href="#tools">Explore tools</a>
+    <a href="#tools" class="nav-button">Explore tools ↗</a>
   </header>
 
   <main>
     <section class="hero">
-      <div class="hero-tag">✦ YOUR EVERYDAY TOOLKIT</div>
+      <div class="hero-tag">
+        <span class="status-dot"></span>
+        YOUR EVERYDAY DIGITAL TOOLKIT
+      </div>
 
-      <h1>Everything you need.<br><span>All in one place.</span></h1>
+      <h1>Less effort.<br><span>More possibilities.</span></h1>
 
       <p>
-        Simple, useful and free everyday tools.
-        Get things done without unnecessary complications.
+        Everything you need to get things done.
+        Simple, useful and accessible in one place.
       </p>
 
-      <a href="#tools" class="primary-button">Explore Xemo →</a>
+      <div class="hero-actions">
+        <a href="#tools" class="primary-button">Explore all tools →</a>
+        <a href="#features" class="secondary-button">Discover Xemo</a>
+      </div>
 
       <div class="hero-note">
-        No complicated setup. Just useful tools.
+        Simple tools. No unnecessary complexity.
       </div>
     </section>
 
-    <section class="search-section" id="tools">
+    <section class="tools-section" id="tools">
       <div class="section-heading">
         <div>
           <span class="eyebrow">THE TOOLKIT</span>
-          <h2>What do you need today?</h2>
+          <h2>Find your next tool.</h2>
+          <p>Useful utilities for everyday tasks.</p>
         </div>
-        <span class="tool-count">12 tools planned</span>
+        <span class="tool-count" id="toolCount">12 tools</span>
       </div>
 
       <div class="search-box">
         <span>⌕</span>
         <input
           type="search"
-          id="toolSearch"
-          placeholder="Search calculators, productivity tools..."
+          id="searchInput"
+          placeholder="Search for a tool..."
           aria-label="Search tools"
         >
       </div>
 
-      <div class="filters" id="categories">
-        <button class="filter active" data-category="all">All tools</button>
-        <button class="filter" data-category="Money">Money</button>
-        <button class="filter" data-category="Productivity">Productivity</button>
-        <button class="filter" data-category="Health">Health</button>
-        <button class="filter" data-category="Documents">Documents</button>
-        <button class="filter" data-category="Everyday">Everyday</button>
+      <div class="categories" id="categories">
+        <button class="category active" data-category="All">All tools</button>
+        <button class="category" data-category="Text">Text</button>
+        <button class="category" data-category="Calculators">Calculators</button>
+        <button class="category" data-category="Image">Image</button>
+        <button class="category" data-category="Productivity">Productivity</button>
       </div>
 
-      <div class="tool-grid" id="toolGrid"></div>
+      <div class="tools-grid" id="toolsGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>
+        No tools found. Try another search.
+      </p>
+    </section>
 
-      <div class="empty-state" id="emptyState" hidden>
-        <h3>No tools found</h3>
-        <p>Try another search or category.</p>
+    <section class="features-section" id="features">
+      <span class="eyebrow">WHY XEMO</span>
+      <h2>Everything in one place.</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <span>⚡</span>
+          <h3>Fast and simple</h3>
+          <p>Get things done without unnecessary steps.</p>
+        </article>
+        <article class="feature-card">
+          <span>✦</span>
+          <h3>One platform</h3>
+          <p>Discover useful tools from one convenient place.</p>
+        </article>
+        <article class="feature-card">
+          <span>◈</span>
+          <h3>Made for everyone</h3>
+          <p>A clean experience across desktop and mobile.</p>
+        </article>
       </div>
     </section>
 
-    <section class="about-section" id="about">
-      <span class="eyebrow">ABOUT XEMO</span>
-      <h2>Less hassle.<br>More getting things done.</h2>
-      <p>
-        Xemo is being built to bring practical everyday tools
-        together in one simple, accessible platform.
-      </p>
+    <section class="pricing-section" id="pricing">
+      <span class="eyebrow">SIMPLE PRICING</span>
+      <h2>More value. Less cost.</h2>
+      <div class="price-card">
+        <h3>Xemo Pro</h3>
+        <div class="price">₹99<span> / month</span></div>
+        <p>For users who want more from Xemo.</p>
+        <ul>
+          <li>Access to Pro tools</li>
+          <li>Enhanced productivity</li>
+          <li>Priority feature updates</li>
+        </ul>
+        <a href="mailto:hello@xemo.com" class="primary-button">Coming soon</a>
+        <small>International pricing: $1/month</small>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <a class="logo" href="index.html">xemo<span>.</span></a>
-    <p>Everyday tools. One platform.</p>
-    <p class="copyright">© <span id="year"></span> Xemo. All rights reserved.</p>
+  <footer>
+    <a href="#" class="logo">xemo<span>.</span></a>
+    <p>Useful tools. Simplified life.</p>
+    <p>© 2026 Xemo. All rights reserved.</p>
   </footer>
 
+  <script src="app.js"></script>
 </body>
 </html>
