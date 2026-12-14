@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Xemo brings useful everyday tools together in one simple platform.">
+  <title>Xemo — Everyday Tools. One Platform.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="index.html">xemo<span>.</span></a>
+
+    <nav class="nav">
+      <a href="#tools">Tools</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a class="header-button" href="#tools">Explore tools</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-tag">✦ YOUR EVERYDAY TOOLKIT</div>
+
+      <h1>Everything you need.<br><span>All in one place.</span></h1>
+
+      <p>
+        Simple, useful and free everyday tools.
+        Get things done without unnecessary complications.
+      </p>
+
+      <a href="#tools" class="primary-button">Explore Xemo →</a>
+
+      <div class="hero-note">
+        No complicated setup. Just useful tools.
+      </div>
+    </section>
+
+    <section class="search-section" id="tools">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE TOOLKIT</span>
+          <h2>What do you need today?</h2>
+        </div>
+        <span class="tool-count">12 tools planned</span>
+      </div>
+
+      <div class="search-box">
+        <span>⌕</span>
+        <input
+          type="search"
+          id="toolSearch"
+          placeholder="Search calculators, productivity tools..."
+          aria-label="Search tools"
+        >
+      </div>
+
+      <div class="filters" id="categories">
+        <button class="filter active" data-category="all">All tools</button>
+        <button class="filter" data-category="Money">Money</button>
+        <button class="filter" data-category="Productivity">Productivity</button>
+        <button class="filter" data-category="Health">Health</button>
+        <button class="filter" data-category="Documents">Documents</button>
+        <button class="filter" data-category="Everyday">Everyday</button>
+      </div>
+
+      <div class="tool-grid" id="toolGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>No tools found</h3>
+        <p>Try another search or category.</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <span class="eyebrow">ABOUT XEMO</span>
+      <h2>Less hassle.<br>More getting things done.</h2>
+      <p>
+        Xemo is being built to bring practical everyday tools
+        together in one simple, accessible platform.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="index.html">xemo<span>.</span></a>
+    <p>Everyday tools. One platform.</p>
+    <p class="copyright">© <span id="year"></span> Xemo. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
